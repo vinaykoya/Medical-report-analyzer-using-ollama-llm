@@ -1,4 +1,4 @@
-# 🧾 Report Simplification & Clinical Text Analysis using Ollama LLM
+# 🧾 Medical Report Simplification & Clinical Text Analysis using Ollama LLM
 
 AI-powered medical document analysis system designed to simplify how users understand their health reports. Instead of manually reading complex medical data, the system automates extraction, analysis, and explanation in a user-friendly way.
 
